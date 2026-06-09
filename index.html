@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardiosense — Commercial Strategy for the First Noninvasive Heart-Pressure Platform</title>
+<meta name="description" content="Investor-facing commercial strategy for Cardiosense: how a first-in-class, FDA De Novo–authorized noninvasive PCWP platform creates a venture-scale category in heart-failure management — five go-to-market strategies, business model, moat, and the HFrEF→HFpEF expansion path.">
+<meta property="og:title" content="Cardiosense — Commercial Strategy (VC View)">
+<meta property="og:description" content="First-in-class noninvasive heart-pressure AI. Five commercial strategies, the moat, and the path to a venture-scale outcome in a $30B+ problem.">
+<style>
+  :root{
+    --ink:#0b1f3a;--ink-soft:#3a5374;--accent:#0a6cff;--accent-2:#0e8c8b;--rose:#c8102e;
+    --paper:#f7fafe;--paper-2:#eef3fb;--card:#ffffff;--line:#dde7f3;--gold:#b8862b;
+    --shadow:0 18px 50px rgba(11,31,58,.10);--maxw:1080px;--narrow:760px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;color:var(--ink);background:var(--paper);
+    font-family:"Inter",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  .narrow{max-width:var(--narrow);margin:0 auto;padding:0 22px}
+  a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+  h1,h2,h3,h4{letter-spacing:-.01em}
+
+  /* hero */
+  header.hero{position:relative;overflow:hidden;color:#eaf2ff;
+    background:radial-gradient(1100px 520px at 82% -10%,rgba(10,108,255,.34),transparent 60%),
+      radial-gradient(820px 460px at 2% 4%,rgba(14,140,139,.30),transparent 60%),
+      linear-gradient(160deg,#06122a,#0b1f3a 55%,#0e2747);padding:64px 0 54px}
+  .kicker{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#88b6ff;margin:0 0 16px}
+  .hero h1{font-size:clamp(30px,5vw,50px);line-height:1.05;margin:0 0 18px;font-weight:800}
+  .hero .dek{font-size:clamp(17px,2.4vw,21px);color:#cfe0fb;max-width:760px;margin:0 0 24px}
+  .pills{display:flex;flex-wrap:wrap;gap:9px}
+  .pill{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+    padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#eaf2ff}
+
+  /* stat band */
+  .stats{background:var(--paper-2);border-bottom:1px solid var(--line)}
+  .stats .grid{display:grid;grid-template-columns:repeat(4,1fr);max-width:980px;margin:0 auto;text-align:center}
+  .stat{padding:26px 14px;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:none}
+  .stat .num{font-size:clamp(24px,3.6vw,38px);font-weight:800;line-height:1;
+    background:linear-gradient(92deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat .lab{font-size:12.5px;color:var(--ink-soft);margin-top:9px;line-height:1.35}
+  @media(max-width:680px){.stats .grid{grid-template-columns:repeat(2,1fr)}
+    .stat:nth-child(2){border-right:none}.stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}}
+
+  section{padding:50px 0}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+  h2.sec{font-size:clamp(23px,3.2vw,32px);margin:0 0 6px;font-weight:800}
+  .sub{color:var(--ink-soft);max-width:760px;margin:0 0 8px}
+  p{margin:16px 0}
+
+  /* funnel */
+  .funnel{display:grid;gap:12px;margin:26px 0}
+  .tier{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;box-shadow:var(--shadow);
+    display:flex;justify-content:space-between;align-items:center;gap:18px}
+  .tier .t-l b{font-size:18px}.tier .t-l span{display:block;color:var(--ink-soft);font-size:14px}
+  .tier .t-r{font-size:clamp(20px,3vw,30px);font-weight:800;white-space:nowrap;
+    background:linear-gradient(92deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tier.tam{border-left:5px solid var(--accent)}
+  .tier.sam{border-left:5px solid var(--accent-2);margin:0 5%}
+  .tier.som{border-left:5px solid var(--gold);margin:0 12%}
+
+  /* strategy cards */
+  .scards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+  @media(max-width:760px){.scards{grid-template-columns:1fr}}
+  .scard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;box-shadow:var(--shadow);position:relative}
+  .scard .tag{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .scard.s1{border-top:4px solid #0a6cff}.scard.s2{border-top:4px solid #0e8c8b}
+  .scard.s3{border-top:4px solid #7a3ff2}.scard.s4{border-top:4px solid #c8102e}
+  .scard.s5{border-top:4px solid #b8862b}
+  .scard h3{margin:6px 0 6px;font-size:20px}
+  .scard .meta{font-size:13.5px;color:var(--ink-soft);margin:10px 0 0}
+  .scard .meta b{color:var(--ink)}
+  .scard p{margin:10px 0;font-size:15.5px}
+  .scard ul{margin:8px 0 0;padding-left:18px;font-size:15px}
+  .scard li{margin:5px 0}
+  .scard.full{grid-column:1 / -1}
+
+  /* model table */
+  table.model{width:100%;border-collapse:collapse;margin:22px 0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  table.model th,table.model td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+  table.model th{background:var(--paper-2);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft)}
+  table.model tr:last-child td{border-bottom:none}
+  table.model td b{color:var(--ink)}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:var(--shadow)}
+  .box h4{margin:0 0 8px;font-size:16px}
+  .box ul{margin:0;padding-left:18px;font-size:15px}.box li{margin:6px 0}
+  .box.moat{border-top:4px solid var(--rose)}
+
+  .roadmap{list-style:none;margin:24px 0 0;padding:0;position:relative}
+  .roadmap:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .roadmap li{position:relative;padding:0 0 20px 38px}
+  .roadmap li:before{content:"";position:absolute;left:2px;top:5px;width:16px;height:16px;border-radius:50%;
+    background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--line)}
+  .roadmap .ph{font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-2)}
+  .roadmap .wt{display:block;margin-top:2px;font-size:16.5px}
+  .roadmap .wt small{display:block;color:var(--ink-soft);font-size:14px}
+
+  blockquote.why{margin:24px 0 0;padding:18px 22px;background:linear-gradient(120deg,#06122a,#0e2747);color:#eaf2ff;border-radius:16px;font-size:18px}
+  blockquote.why b{color:#9fd0ff}
+
+  .note{background:#fff7e8;border:1px solid #f0dcae;border-radius:12px;padding:14px 16px;margin:24px 0 0;font-size:13.5px;color:#6b531f}
+  footer{background:#06122a;color:#b9cdec;padding:34px 0 48px;font-size:13.5px;line-height:1.6;margin-top:10px}
+  footer h5{color:#fff;margin:0 0 8px}
+  .reflist{font-size:12.5px;color:var(--ink-soft);line-height:1.55}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Cardiosense · Commercial Strategy · Investor View</p>
+    <h1>The first noninvasive heart‑pressure reading — and the category it can build.</h1>
+    <p class="dek">Cardiosense turned a 20‑year science bet into an FDA De Novo first: an AI that estimates a patient's cardiac filling pressure from a chest sensor, no implant required. This is the commercial thesis — five ways to monetize a first‑in‑class platform in a $30B+ problem, the moat that protects it, and the path to a venture‑scale outcome.</p>
+    <div class="pills">
+      <span class="pill">$30B+ HF Problem</span>
+      <span class="pill">First‑in‑class De Novo</span>
+      <span class="pill">Recurring SaaS economics</span>
+      <span class="pill">PCCP Compounding Moat</span>
+      <span class="pill">HFrEF → HFpEF expansion</span>
+    </div>
+  </div>
+</header>
+
+<section class="stats">
+  <div class="grid">
+    <div class="stat"><div class="num">~6M</div><div class="lab">U.S. adults with heart failure (≈$30.7B annual cost)</div></div>
+    <div class="stat"><div class="num">~$15.7K</div><div class="lab">cost of a single 30‑day HF readmission — the event we prevent</div></div>
+    <div class="stat"><div class="num">1st</div><div class="lab">noninvasive, AI PCWP estimate ever FDA‑authorized (De Novo)</div></div>
+    <div class="stat"><div class="num">$0</div><div class="lab">implant required — vs. a catheter or surgical sensor today</div></div>
+  </div>
+</section>
+
+<!-- WHY NOW -->
+<section>
+  <div class="narrow">
+    <p class="eyebrow">The Opportunity</p>
+    <h2 class="sec">Pressure‑guided heart‑failure care works. The implant was the bottleneck.</h2>
+    <p>Heart failure is a chronic, decompensating disease: patients cycle between "stable" and the emergency department, and the hidden driver is <b>congestion</b> — rising fluid pressure that climbs days before symptoms. Landmark trials (CardioMEMS / GUIDE‑HF) proved that managing patients to a <b>pulmonary capillary wedge / pulmonary‑artery pressure</b> reduces hospitalizations. But that proof was locked behind an <b>implanted sensor</b> — a procedure, a cath lab, a specialist, and a cost that gate it to a sliver of eligible patients.</p>
+    <p><b>Cardiosense removes the implant.</b> The same pressure signal, estimated by AI from a wearable chest sensor (the FDA‑cleared CardioTag™ capturing ECG + PPG + seismocardiography), validated against right‑heart catheterization in the 310‑patient SEISMIC‑HF I study with accuracy comparable to implanted sensors. Take a proven, reimbursed care model and strip out the surgery, and the addressable population expands from tens of thousands to millions. <b>That is the venture thesis.</b></p>
+    <p>The timing compounds it: an aging HF population (+46% prevalence projected by 2030), a payer system penalized for readmissions, and a maturing <b>remote patient monitoring</b> reimbursement framework (CPT 99453/99454/99457/99458) that already pays clinicians to monitor chronic patients at home.</p>
+  </div>
+</section>
+
+<!-- MARKET SIZE -->
+<section class="alt">
+  <div class="narrow">
+    <p class="eyebrow">Market Size</p>
+    <h2 class="sec">From a 6‑million‑patient ceiling to a focused first beachhead</h2>
+    <p class="sub">Illustrative funnel. Cardiosense doesn't need the whole market to be venture‑scale — it needs the high‑risk, reimbursed segment where pressure‑guided care already has evidence.</p>
+    <div class="funnel">
+      <div class="tier tam"><div class="t-l"><b>TAM — All U.S. heart failure</b><span>~6M patients · chronic, recurring monitoring need</span></div><div class="t-r">$5–8B+</div></div>
+      <div class="tier sam"><div class="t-l"><b>SAM — Symptomatic HFrEF + HFpEF on guideline therapy</b><span>NYHA II–IV, the actively‑managed, decompensation‑prone population</span></div><div class="t-r">$2–3B</div></div>
+      <div class="tier som"><div class="t-l"><b>SOM — Initial label beachhead (HFrEF, LVEF ≤40%, NYHA II–IV)</b><span>Recently‑discharged / high‑risk patients in HF clinics &amp; health systems</span></div><div class="t-r">$300–600M</div></div>
+    </div>
+    <p>Sizing logic: a recurring monitoring revenue of roughly <b>$1,000–1,800 per patient per year</b> (device + software, billed through RPM or sold enterprise) across even a low‑single‑digit‑percent share of the symptomatic population is a nine‑figure revenue line — before HFpEF, before new algorithms, before international. The chronic, lifelong nature of HF makes this <b>annuity revenue, not one‑time device sales</b>.</p>
+    <div class="note">Market figures are illustrative strategic estimates built from public HF prevalence/cost data and RPM reimbursement rates — not company guidance or financial projections. Final sizing should be validated against Cardiosense's pricing, label, and payer contracts.</div>
+  </div>
+</section>
+
+<!-- FIVE STRATEGIES -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Five Commercial Strategies</p>
+    <h2 class="sec">Multiple shots on goal — from a clean SaaS wedge to a platform endgame</h2>
+    <p class="sub">These are complementary, not mutually exclusive. A typical venture path lands with #1–2, layers #3–4 for scale and non‑dilutive capital, and builds toward #5 for terminal defensibility.</p>
+
+    <div class="scards">
+
+      <div class="scard s1">
+        <span class="tag">Strategy 1 · Land</span>
+        <h3>RPM‑Reimbursed Monitoring SaaS</h3>
+        <p>Sell the device + algorithm as a recurring, per‑patient‑per‑month service that HF clinics and cardiologists bill through established remote‑patient‑monitoring codes. The clinician captures reimbursement and better outcomes; Cardiosense captures recurring software margin.</p>
+        <p class="meta"><b>Who pays:</b> Clinic/health system (reimbursed by Medicare/commercial via CPT 99453/99454/99457/99458).<br>
+        <b>Revenue:</b> PPPM subscription + device. <b>Why VC likes it:</b> recurring, software‑like gross margins, fast to contract, rides an existing reimbursement rail.<br>
+        <b>Risk:</b> RPM rate changes; requires clinician workflow adoption.</p>
+      </div>
+
+      <div class="scard s2">
+        <span class="tag">Strategy 2 · Expand</span>
+        <h3>Health‑System Enterprise &amp; Readmission Reduction</h3>
+        <p>Sell top‑down to health systems and integrated delivery networks as an enterprise tool to cut 30‑day HF readmissions — directly attacking CMS readmission penalties (HRRP) and the ~$15.7K cost of each readmission. Land in the HF service line, expand across cardiology.</p>
+        <p class="meta"><b>Who pays:</b> Hospital/IDN budgets + quality/value teams.<br>
+        <b>Revenue:</b> Enterprise SaaS + per‑patient. <b>Why VC likes it:</b> large contract sizes, sticky, clear hard‑dollar ROI (avoided penalties + bed‑days).<br>
+        <b>Risk:</b> Long hospital sales cycles; needs outcomes data to close.</p>
+      </div>
+
+      <div class="scard s3">
+        <span class="tag">Strategy 3 · Align</span>
+        <h3>Payer &amp; Value‑Based / Risk‑Sharing</h3>
+        <p>Contract directly with Medicare Advantage plans, ACOs, and at‑risk provider groups on a per‑member or shared‑savings basis. Every prevented hospitalization is shared upside. This converts the product from a cost line into a margin‑expansion tool for whoever owns the risk.</p>
+        <p class="meta"><b>Who pays:</b> Payers / risk‑bearing entities.<br>
+        <b>Revenue:</b> PMPM + shared savings. <b>Why VC likes it:</b> aligns price to avoided cost (high willingness to pay), expands TAM beyond fee‑for‑service.<br>
+        <b>Risk:</b> Requires outcomes proof and actuarial trust; longer to stand up.</p>
+      </div>
+
+      <div class="scard s4">
+        <span class="tag">Strategy 4 · Partner</span>
+        <h3>Pharma &amp; Device Channel Partnerships</h3>
+        <p>Position the platform as a <b>GDMT titration companion</b> — the objective pressure signal that tells clinicians when to up‑titrate heart‑failure drugs. Co‑promotion with pharma (whose therapies work better when titrated to pressure), distribution through cardiology device sales forces, and decentralized‑trial endpoints for biopharma. Largely <b>non‑dilutive</b> capital and instant reach.</p>
+        <p class="meta"><b>Who pays:</b> Pharma/medtech partners; CROs.<br>
+        <b>Revenue:</b> Partnership/milestone + data/endpoint fees. <b>Why VC likes it:</b> non‑dilutive funding, distribution leverage, validation by incumbents.<br>
+        <b>Risk:</b> Partner dependency; slower, relationship‑driven.</p>
+      </div>
+
+      <div class="scard s5">
+        <span class="tag">Strategy 5 · Compound</span>
+        <h3>Multimodal Cardiac Data &amp; Algorithm Platform</h3>
+        <p>The end state: CardioTag is a <b>multimodal cardiac data platform</b>, and PCWP is just the first algorithm. Under the FDA <b>PCCP</b> framework, Cardiosense can ship validated algorithm updates and new biomarkers (volume status, HFpEF, hemodynamic instability) without re‑filing each time — a continuously‑improving product and a proprietary real‑world cardiac dataset that compounds with every patient.</p>
+        <p class="meta"><b>Who pays:</b> All of the above, across an expanding indication set.<br>
+        <b>Revenue:</b> Platform + per‑algorithm + data/RWE. <b>Why VC likes it:</b> terminal defensibility, data flywheel, optionality across cardiology.<br>
+        <b>Risk:</b> Execution/time; the long game built on near‑term revenue.</p>
+      </div>
+
+      <div class="scard full" style="border-top:4px solid #0b1f3a">
+        <span class="tag" style="color:#0b1f3a">Recommended sequence</span>
+        <h3>Land with 1–2 · fund &amp; scale with 3–4 · win with 5</h3>
+        <p style="margin:8px 0 0">Open with the <b>RPM SaaS wedge</b> in specialty HF clinics (fast revenue, proof points), expand into <b>enterprise health‑system</b> contracts using readmission ROI, then layer <b>payer/value‑based</b> deals and <b>pharma partnerships</b> for non‑dilutive scale — all while the <b>PCCP‑enabled platform</b> turns accumulating data into new indications and a widening moat.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESS MODEL -->
+<section class="alt">
+  <div class="narrow">
+    <p class="eyebrow">Business Model &amp; Economics</p>
+    <h2 class="sec">Hardware‑enabled, software‑monetized — the durable model</h2>
+    <p>The CardioTag sensor is the razor; the algorithm subscription is the blade. Hardware gets the product on the patient; the recurring, high‑margin software relationship is where enterprise value accrues — and it renews for the life of a chronic disease.</p>
+    <table class="model">
+      <tr><th>Lever</th><th>Strategic intent</th></tr>
+      <tr><td><b>Pricing</b></td><td>Recurring per‑patient‑per‑month (~$1–1.8K/patient/yr illustrative), billed via RPM or bundled into enterprise/at‑risk contracts.</td></tr>
+      <tr><td><b>Gross margin</b></td><td>Software‑led economics; sensor cost amortized over a long monitoring relationship.</td></tr>
+      <tr><td><b>Retention / LTV</b></td><td>HF is lifelong — multi‑year monitoring per patient drives high LTV and net revenue retention.</td></tr>
+      <tr><td><b>Acquisition</b></td><td>Concentrated buyers (HF clinics, IDNs, payers) → efficient, repeatable enterprise CAC vs. consumer.</td></tr>
+      <tr><td><b>Flywheel</b></td><td>More patients → more data → better &amp; new PCCP‑approved algorithms → more indications → more patients.</td></tr>
+    </table>
+    <blockquote class="why">A device company sells a box once. <b>Cardiosense sells a continuously‑improving clinical decision</b> to a chronic population, every month, for years — with a regulatory moat that lets the product get better without getting re‑reviewed. That is the difference between a medtech exit and a venture‑scale platform.</blockquote>
+  </div>
+</section>
+
+<!-- MOAT + ROADMAP -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Defensibility &amp; Expansion</p>
+    <h2 class="sec">The moat — and where the platform goes next</h2>
+    <div class="grid2">
+      <div class="box moat">
+        <h4>Why it's hard to copy</h4>
+        <ul>
+          <li><b>First‑in‑class De Novo predicate.</b> Cardiosense helped write the FDA special controls for this device type — every fast‑follower must clear against <em>its</em> standard.</li>
+          <li><b>Breakthrough‑tier + PCCP.</b> Prioritized FDA engagement plus a pre‑authorized path to ship algorithm updates without re‑filing — competitors re‑submit; Cardiosense iterates.</li>
+          <li><b>Clinical evidence.</b> SEISMIC‑HF I (310 patients vs. right‑heart cath; JACC: Heart Failure; AHA/TCT) — a high, expensive bar to replicate.</li>
+          <li><b>No implant.</b> Structurally lower adoption barrier and cost than CardioMEMS‑class implants — a wedge incumbents can't easily match without abandoning their installed base.</li>
+          <li><b>Multimodal signal + data flywheel.</b> Proprietary ECG+PPG+SCG dataset that compounds with scale.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h4>Expansion roadmap</h4>
+        <ul class="roadmap" style="list-style:none">
+          <li><span class="ph">Now</span><span class="wt">HFrEF, NYHA II–IV<small>De Novo label; land in HF clinics &amp; health systems.</small></span></li>
+          <li><span class="ph">Next</span><span class="wt">HFpEF — the other half of HF<small>Largest untapped HF segment; hardest to manage today.</small></span></li>
+          <li><span class="ph">Then</span><span class="wt">Broader hemodynamics &amp; volume status<small>New PCCP‑enabled algorithms on the same sensor.</small></span></li>
+          <li><span class="ph">Later</span><span class="wt">Adjacent cardiology + international<small>Platform extension; ex‑US regulatory leverage off U.S. evidence.</small></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="alt">
+  <div class="narrow">
+    <p class="eyebrow">The Investment Case</p>
+    <h2 class="sec">Category creation, recurring economics, defensible moat — at the scale of a chronic epidemic</h2>
+    <p>Cardiosense is not selling a better gadget into a crowded market. It is <b>creating a category</b>: noninvasive, AI‑measured cardiac pressure, authorized by the FDA as a first‑of‑its‑kind device, monetized as recurring software across a 6‑million‑patient chronic population, and defended by a regulatory and data moat that compounds. The near‑term revenue is real and reimbursed; the long‑term option value — HFpEF, new biomarkers, a cardiac data platform — is enormous. <b>Multiple credible paths to scale, each independently fundable, converging on the same durable platform.</b></p>
+    <div class="note">This page presents strategic options and illustrative economics for discussion. Market/reimbursement figures are drawn from public sources (AHA HF statistics; CMS RPM CPT codes; published HF cost/readmission data; CardioMEMS/GUIDE‑HF literature). It is not investment advice, a securities offering, or official Cardiosense financial guidance.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h5>Cardiosense — Commercial Strategy</h5>
+    <p>Prepared as a strategic discussion document. Product facts (CardioTag™ 510(k), PCWP Analysis Software™ FDA De Novo, SEISMIC‑HF I) are drawn from public Cardiosense and FDA materials. The CardioTag™ device and PCWP Analysis Software™ are authorized as Class II medical devices in the U.S.; the PCWP software is indicated for adult HFrEF (LVEF ≤ 40%, NYHA II–IV). · <a href="https://cardiosense.com/">cardiosense.com</a></p>
+    <p class="reflist"><b>Sources:</b> American Heart Association Heart Disease &amp; Stroke Statistical Update (HF prevalence ~6M; ~$30.7B annual cost); published HF 30‑day readmission cost (~$15.7K/patient); CMS Remote Patient Monitoring CPT codes 99453/99454/99457/99458; Abbott CardioMEMS / GUIDE‑HF pressure‑guided management literature; Cardiosense Business Wire releases &amp; cardiosense.com (CardioTag 510(k) Jul 2025; PCWP Analysis Software De Novo May 2026; SEISMIC‑HF I, JACC: Heart Failure 2025).</p>
+  </div>
+</footer>
+
+</body>
+</html>
